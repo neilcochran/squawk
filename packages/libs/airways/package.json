@@ -46,7 +46,7 @@
   },
   "devDependencies": {
     "@squawk/airway-data": "^0.7.3",
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.10"
   },
   "keywords": [
     "aviation",

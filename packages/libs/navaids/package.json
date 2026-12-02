@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@squawk/navaid-data": "^0.8.2",
-    "@types/node": "^26.6.6"
+    "@types/node": "^26.6.10"
   },
   "keywords": [
     "aviation",
